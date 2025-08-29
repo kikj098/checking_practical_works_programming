@@ -1,0 +1,40 @@
+1
+-eout Введите возраст: Вам 1 год.
+-contains год
+-not-contain года & лет
+-
+22
+-eout Введите возраст: Вам 22 года.
+-contains года
+-not-contain год & лет
+-
+11
+-eout Введите возраст: Вам 11 лет.
+-contains лет
+-not-contain года & год
+-
+101
+-eout Введите возраст: Вам 101 год.
+-contains год
+-not-contain года & лет
+-
+112
+-eout Введите возраст: Вам 112 лет.
+-contains лет
+-not-contain года & год
+-
+55
+-eout Введите возраст: Вам 55 лет.
+-contains лет
+-not-contain года & год
+-
+100
+-eout Введите возраст: Вам 100 лет.
+-contains лет
+-not-contain года & год
+-
+39
+-eout Введите возраст: Вам 39 лет.
+-contains лет
+-not-contain года & год
+-

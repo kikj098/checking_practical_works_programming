@@ -1,0 +1,149 @@
+[
+  {
+    "group": ["9А", "9Б", "9В"],
+    "theme": "Pascal",
+    "name": "10a_Euclid",
+    "tasks": [
+      {
+        "name": "standard",
+        "test_block": "nod_2",
+        "group": 1
+      },
+      {
+        "name": "modified",
+        "test_block": "nod_2",
+        "group": 2
+      },
+      {
+        "name": "condition",
+        "test_block": "nod_2_condition",
+        "group": 3
+      }
+    ]
+  },
+  {
+    "group": ["10А"],
+    "theme": "Python",
+    "name": "05_while",
+    "tasks": [
+      {
+        "name": "w_reverse",
+        "test_block": "w_reverse",
+        "group": 1
+      },
+      {
+        "name": "w_direct",
+        "test_block": "w_direct",
+        "group": 1
+      },
+      {
+        "name": "sum_even",
+        "test_block": "sum_even_digits",
+        "group": 2
+      },
+      {
+        "name": "sum_odd",
+        "test_block": "sum_odd_digits",
+        "group": 2
+      },
+      {
+        "name": "count_digit_n",
+        "test_block": "count_digit_n",
+        "group": 3
+      },
+      {
+        "name": "max_odd_digit",
+        "test_block": "max_odd_digit",
+        "group": 4
+      },
+      {
+        "name": "max_even_digit",
+        "test_block": "max_even_digit",
+        "group": 4
+      },
+      {
+        "name": "min_odd_digit",
+        "test_block": "min_odd_digit",
+        "group": 4
+      },
+      {
+        "name": "min_even_digit",
+        "test_block": "min_even_digit",
+        "group": 4
+      },
+      {
+        "name": "same_side_by_side",
+        "test_block": "same_side_by_side",
+        "group": 5
+      },
+      {
+        "name": "same_digits",
+        "test_block": "same_digits",
+        "group": 6
+      }
+    ]
+  },
+
+  {
+    "group": ["10Б"],
+    "theme": "Python",
+    "name": "05_while",
+    "tasks": [
+      {
+        "name": "w_reverse",
+        "test_block": "w_reverse",
+        "group": 1
+      },
+      {
+        "name": "w_direct",
+        "test_block": "w_direct",
+        "group": 1
+      },
+      {
+        "name": "sum_even",
+        "test_block": "sum_even_digits",
+        "group": 2
+      },
+      {
+        "name": "sum_odd",
+        "test_block": "sum_odd_digits",
+        "group": 2
+      },
+      {
+        "name": "count_digit_n",
+        "test_block": "count_digit_n",
+        "group": 3
+      },
+      {
+        "name": "max_odd_digit",
+        "test_block": "max_odd_digit",
+        "group": 4
+      },
+      {
+        "name": "max_even_digit",
+        "test_block": "max_even_digit",
+        "group": 4
+      },
+      {
+        "name": "min_odd_digit",
+        "test_block": "min_odd_digit",
+        "group": 4
+      },
+      {
+        "name": "min_even_digit",
+        "test_block": "min_even_digit",
+        "group": 4
+      },
+      {
+        "name": "same_side_by_side",
+        "test_block": "same_side_by_side",
+        "group": 5
+      },
+      {
+        "name": "same_digits",
+        "test_block": "same_digits",
+        "group": 6
+      }
+    ]
+  }
+]

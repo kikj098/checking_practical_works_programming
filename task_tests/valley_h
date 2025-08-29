@@ -1,0 +1,12 @@
+3
+-contains 3-2-1-0-1-2-3
+-not-contain 4
+-
+1
+-contains 1-0-1
+-not-contain 2
+-
+9
+-contains 9-8-7-6-5-4-3-2-1-0-1-2-3-4-5-6-7-8-9
+-not-contain 10
+-

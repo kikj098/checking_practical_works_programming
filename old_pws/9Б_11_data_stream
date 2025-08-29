@@ -1,0 +1,20 @@
+Pascal
+11_data_stream
+multiple_of_3_w multiple_of_3
+multiple_of_3_r multiple_of_3
+multiple_of_5_w multiple_of_5
+multiple_of_5_r multiple_of_5
+multiple_of_7_w multiple_of_7
+multiple_of_7_r multiple_of_7
+two_digit_end_3_w two_digit_end_3
+two_digit_end_3_r two_digit_end_3
+three_digit_end_6_w three_digit_end_6
+three_digit_end_6_r three_digit_end_6
+max_even_number_w max_even_number
+max_even_number_r max_even_number
+min_even_number_w min_even_number
+min_even_number_r min_even_number
+max_odd_number_w max_odd_number
+max_odd_number_r max_odd_number
+min_odd_number_w min_odd_number
+min_odd_number_r min_odd_number

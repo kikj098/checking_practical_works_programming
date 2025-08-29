@@ -1,0 +1,12 @@
+4
+-contains 1 2 3 4
+-not-contain 0 & 5
+-
+1
+-contains 1
+-not-contain 0 & 2
+-
+9
+-contains 1 2 3 4 5 6 7 8 9
+-not-contain 0 & 11
+-

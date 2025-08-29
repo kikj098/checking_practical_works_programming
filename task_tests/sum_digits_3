@@ -1,0 +1,14 @@
+123
+-contains 6
+-
+-123
+-contains 6
+-not-contain -6
+-
+900
+-contains 9
+-
+-900
+-contains 9
+-not-contain -9
+-

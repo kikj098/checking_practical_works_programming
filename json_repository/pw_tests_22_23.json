@@ -1,0 +1,144 @@
+{
+  "w_reverse": [
+    {
+      "input": "4",
+      "expected_output": "n = 4;\n3;\n2;\n1.\n",
+      "contains": "4;\n3;\n2;\n1."
+    },
+    {
+      "input": "1",
+      "expected_output": "n = 1.\n",
+      "contains": "1."
+    },
+    {
+      "input": "10",
+      "expected_output": "n = 10;\n9;\n8;\n7;\n6;\n5;\n4;\n3;\n2;\n1.\n",
+      "contains": "10;\n9;\n8;\n7;\n6;\n5;\n4;\n3;\n2;\n1."
+    }
+  ],
+
+  "w_direct": [
+    {
+      "input": "4",
+      "expected_output": "n = 1 – 2 – 3 - 4",
+      "contains": "1 – 2 – 3 - 4"
+    },
+    {
+      "input": "1",
+      "expected_output": "n = 1",
+      "contains": "1"
+    },
+    {
+      "input": "10",
+      "expected_output": "n = 1 – 2 – 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10",
+      "contains": "1 – 2 – 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10"
+    }
+  ],
+
+  "sum_even_digits": [
+    {
+      "input": "1234",
+      "expected_output": "Введите натуральное число: Сумма чётных цифр числа 6\n",
+      "contains": "6"
+    },
+    {
+      "input": "5678",
+      "expected_output": "Введите натуральное число: Сумма чётных цифр числа 14\n",
+      "contains": "14"
+    }
+  ],
+
+  "sum_odd_digits": [
+    {
+      "input": "1234",
+      "expected_output": "Введите натуральное число: Сумма нечётных цифр числа 4\n",
+      "contains": "4"
+    },
+    {
+      "input": "5678",
+      "expected_output": "Введите натуральное число: Сумма нечётных цифр числа 12\n",
+      "contains": "12"
+    }
+  ],
+
+  "count_digit_n": [
+    {
+      "input": "5000\n0",
+      "expected_output": "Введите натуральное число: Введите искомую цифру: В числе «5000» количество цифр «0» = 3\n",
+      "contains": "В числе «5000» количество цифр «0» = 3"
+    },
+    {
+      "input": "1232\n2",
+      "expected_output": "Введите натуральное число: Введите искомую цифру: В числе «1232» количество цифр «2» = 2\n",
+      "contains": "В числе «1232» количество цифр «2» = 2"
+    },
+    {
+      "input": "1232\n8",
+      "expected_output": "Введите натуральное число: Введите искомую цифру: В числе «1232» количество цифр «8» = 0\n",
+      "contains": "В числе «1232» количество цифр «8» = 0"
+    }
+  ],
+
+  "max_odd_digit": [
+    {
+      "input": "1234",
+      "expected_output": "Введите натуральное число: Наибольшая нечётная цифра 3\n",
+      "contains": "3"
+    }
+  ],
+
+  "max_even_digit": [
+    {
+      "input": "1234",
+      "expected_output": "Введите натуральное число: Наибольшая чётная цифра 4\n",
+      "contains": "4"
+    }
+  ],
+
+  "min_odd_digit": [
+    {
+      "input": "1234",
+      "expected_output": "Введите натуральное число: Наименьшая нечётная цифра 1\n",
+      "contains": "1"
+    }
+  ],
+
+  "min_even_digit": [
+    {
+      "input": "1234",
+      "expected_output": "Введите натуральное число: Наименьшая чётная цифра 2\n",
+      "contains": "2"
+    }
+  ],
+
+  "same_side_by_side": [
+    {
+      "input": "12234",
+      "expected_output": "",
+      "contains": "да"
+    },
+    {
+      "input": "12342",
+      "expected_output": "",
+      "contains": "нет"
+    }
+  ],
+
+  "same_digits": [
+    {
+      "input": "1234",
+      "expected_output": "",
+      "contains": "нет"
+    },
+    {
+      "input": "12234",
+      "expected_output": "",
+      "contains": "да"
+    },
+    {
+      "input": "12342",
+      "expected_output": "",
+      "contains": "да"
+    }
+  ]
+}

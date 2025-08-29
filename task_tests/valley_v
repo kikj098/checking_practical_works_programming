@@ -1,0 +1,12 @@
+4
+-contains 1\n2\n3\n4\n
+-not-contain 0 & 5
+-
+1
+-contains 1\n
+-not-contain 0 & 2
+-
+9
+-contains 1\n2\n3\n4\n5\n6\n7\n8\n9\n
+-not-contain 0 & 11
+-
